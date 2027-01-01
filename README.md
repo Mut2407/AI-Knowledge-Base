@@ -8,18 +8,22 @@ DocuMind cho phép người dùng tải tài liệu lên, hệ thống tự đ�
 
 # Chạy dự án
 1. Cấu hình DB trong .env (đảm bảo PostgreSQL đã có database và user khớp với DATABASE_URL).
-2. Tạo và chạy migration để tạo bảng (users, documents):
-```
+
+2. Tạo và chạy migration để tạo bảng (users, documents)
+
+```py
 uv run alembic -c alembic/alembic.ini revision --autogenerate -m "init"
 uv run alembic -c alembic/alembic.ini upgrade head
 ```
 
-3. Khởi chạy API server:
-```
-uv run uvicorn app.main:app --reload`
+3. Khởi chạy API server
+
+```py
+uv run uvicorn app.main:app --reload
 ```
 
+```
 http://127.0.0.1:8000/health
 http://127.0.0.1:8000/ready
 http://127.0.0.1:8000/docs
-
+```

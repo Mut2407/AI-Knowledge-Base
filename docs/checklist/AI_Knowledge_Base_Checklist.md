@@ -30,7 +30,7 @@ thông tin và đặt câu hỏi thông qua RAG (Retrieval-Augmented Generation)
 
 ### Implementation
 
--   [ ] Xây dựng API upload tài liệu.
+-   [x] Xây dựng API upload tài liệu.
 -   [ ] Xây dựng API download và xem thông tin tài liệu.
 -   [ ] Xây dựng API delete tài liệu.
 -   [ ] Xây dựng chức năng quản lý metadata.
@@ -46,10 +46,10 @@ thông tin và đặt câu hỏi thông qua RAG (Retrieval-Augmented Generation)
 
 ### Artifact
 
--   [ ] Document Management API.
--   [ ] Database Schema cho tài liệu.
--   [ ] API Documentation.
--   [ ] Test Report cho Document Management.
+-   [x] Document Management API.
+-   [x] Database Schema cho tài liệu.
+-   [x] API Documentation.
+-   [x] Test Report cho Document Management.
 
 ------------------------------------------------------------------------
 
