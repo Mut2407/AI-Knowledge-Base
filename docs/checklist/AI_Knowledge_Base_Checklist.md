@@ -39,17 +39,17 @@ thông tin và đặt câu hỏi thông qua RAG (Retrieval-Augmented Generation)
 
 ### Execute
 
--   [ ] Chạy API upload với từng định dạng tài liệu.
--   [ ] Kiểm tra trường hợp file không hợp lệ hoặc vượt giới hạn.
--   [ ] Kiểm tra chức năng download và delete.
--   [ ] Kiểm tra metadata được lưu chính xác.
+-   [x] Chạy API upload với từng định dạng tài liệu.
+-   [x] Kiểm tra trường hợp file không hợp lệ hoặc vượt giới hạn.
+-   [x] Kiểm tra chức năng download và delete.
+-   [x] Kiểm tra metadata được lưu chính xác.
 
 ### Artifact
 
 -   [x] Document Management API.
 -   [x] Database Schema cho tài liệu.
 -   [x] API Documentation.
--   [ ] Test Report cho Document Management.
+-   [x] Test Report cho Document Management.
 
 ------------------------------------------------------------------------
 
