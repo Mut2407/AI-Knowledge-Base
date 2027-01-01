@@ -23,10 +23,10 @@ thông tin và đặt câu hỏi thông qua RAG (Retrieval-Augmented Generation)
 
 ### Proposal
 
--   [ ] Xác định các định dạng tài liệu hỗ trợ: PDF, DOCX, TXT, MD.
--   [ ] Xác định giới hạn dung lượng và số lượng file upload.
--   [ ] Thiết kế cấu trúc metadata cho tài liệu.
--   [ ] Xác định vòng đời và trạng thái tài liệu.
+-   [x] Xác định các định dạng tài liệu hỗ trợ: PDF, DOCX, TXT, MD.
+-   [x] Xác định giới hạn dung lượng và số lượng file upload.
+-   [x] Thiết kế cấu trúc metadata cho tài liệu.
+-   [x] Xác định vòng đời và trạng thái tài liệu.
 
 ### Implementation
 
